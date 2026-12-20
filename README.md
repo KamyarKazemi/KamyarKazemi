@@ -39,6 +39,8 @@
 
 <p align="center">
   <a href="https://portfolio-wine-rho-76.vercel.app/en"><img src="assets/link-website.png" height="46" alt="Website"></a>
+  <a href="https://www.youtube.com/@KamyarKazemii"><img src="assets/link-youtube.png" height="46" alt="YouTube"></a>
   <a href="https://instagram.com/kamyar__kazemi"><img src="assets/link-instagram.png" height="46" alt="Instagram"></a>
+  <a href="https://x.com/KamyarKazemi"><img src="assets/link-x.png" height="46" alt="X"></a>
   <a href="https://t.me/Kazemi_Kamyar"><img src="assets/link-telegram.png" height="46" alt="Telegram"></a>
 </p>
